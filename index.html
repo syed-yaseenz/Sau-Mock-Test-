@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,6 +13,157 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="stylesheet" href="style.css">
+
+<!-- GRAND MOCK TEST STYLING -->
+<style>
+.grand-mock-section {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 2px solid #eeeef4;
+}
+
+.grand-badge {
+    background: #fff1d8;
+    color: #b77912;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 9px 13px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.grand-test-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.grand-test-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: #f8f8ff;
+    border: 1px solid #e6e4fa;
+    border-left: 5px solid #5146c8;
+    border-radius: 14px;
+}
+
+.medical-grand {
+    border-left-color: #07965c;
+}
+
+.grand-test-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: grid;
+    place-items: center;
+    background: #e9e7ff;
+    color: #5146c8;
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.medical-grand .grand-test-icon {
+    background: #e4f7ed;
+    color: #07965c;
+}
+
+.grand-test-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.grand-test-info h3 {
+    color: #20243a;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.grand-test-info p {
+    color: #777e91;
+    font-size: 11px;
+    margin-top: 6px;
+    line-height: 1.7;
+}
+
+.grand-description {
+    display: inline-block;
+    color: #a87517;
+    background: #fff5df;
+    padding: 5px 9px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.grand-test-btn {
+    display: inline-block;
+    background: #d9d7e8;
+    color: #77738b;
+    border: none;
+    padding: 11px 15px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    text-decoration: none;
+    cursor: not-allowed;
+    pointer-events: none;
+    opacity: .85;
+}
+
+@media (max-width: 600px) {
+    .grand-test-card {
+        padding: 13px 10px;
+        gap: 9px;
+    }
+
+    .grand-test-icon {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        font-size: 15px;
+    }
+
+    .grand-test-info h3 {
+        font-size: 12px;
+    }
+
+    .grand-test-info p {
+        font-size: 9px;
+    }
+
+    .grand-description {
+        font-size: 9px;
+    }
+
+    .grand-test-btn {
+        padding: 9px 7px;
+        font-size: 9px;
+    }
+
+    .grand-badge {
+        font-size: 8px;
+        padding: 7px 8px;
+    }
+}
+
+@media (max-width: 360px) {
+    .grand-test-card {
+        flex-wrap: wrap;
+    }
+
+    .grand-test-btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+</style>
+
 </head>
 
 <body>
@@ -327,7 +479,7 @@
         </div>
 
         <!-- PRE-ENGINEERING REGISTRATION NOTICE -->
-            <div class="registration-reminder">
+        <div class="registration-reminder">
             <a href="https://docs.google.com/forms/d/1t76SO3j380SqWgoWIX64C0JE6DS8AYIYCFx8lxLrAiY/edit?chromeless=1"
                target="_blank"
                rel="noopener noreferrer">
@@ -471,6 +623,105 @@
 
         </div>
 
+
+        <!-- GRAND MOCK TESTS SECTION -->
+        <section class="grand-mock-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>
+                        <i class="fas fa-trophy"></i>
+                        Grand Mock Tests
+                    </h2>
+
+                    <p>
+                        Special Grand Mock Tests for SAU Entry Test 2026
+                    </p>
+                </div>
+
+                <span class="grand-badge">COMING SOON</span>
+
+            </div>
+
+
+            <div class="grand-test-list">
+
+                <!-- GRAND MOCK TEST PRE-MEDICAL -->
+                <div class="grand-test-card medical-grand">
+
+                    <div class="grand-test-icon">
+                        <i class="fas fa-dna"></i>
+                    </div>
+
+                    <div class="grand-test-info">
+
+                        <h3>Grand Mock Test – Pre-Medical</h3>
+
+                        <p>
+                            Pre-Medical · 100 MCQs ·
+                            100 Total Marks · 100 Minutes
+                        </p>
+
+                        <span class="grand-description">
+                            <i class="fas fa-clock"></i>
+                            Description: Coming Soon
+                        </span>
+
+                    </div>
+
+                    <a href="https://www.rayvila.com/g.php/241008011611"
+                       class="grand-test-btn"
+                       aria-disabled="true"
+                       tabindex="-1">
+
+                        Coming Soon
+
+                    </a>
+
+                </div>
+
+
+                <!-- GRAND MOCK TEST PRE-ENGINEERING -->
+                <div class="grand-test-card engineering-grand">
+
+                    <div class="grand-test-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+
+                    <div class="grand-test-info">
+
+                        <h3>Grand Mock Test – Pre-Engineering</h3>
+
+                        <p>
+                            Pre-Engineering · 100 MCQs ·
+                            100 Total Marks · 100 Minutes
+                        </p>
+
+                        <span class="grand-description">
+                            <i class="fas fa-clock"></i>
+                            Description: Coming Soon
+                        </span>
+
+                    </div>
+
+                    <a href="https://www.rayvila.com/g.php/241008011644"
+                       class="grand-test-btn"
+                       aria-disabled="true"
+                       tabindex="-1">
+
+                        Coming Soon
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+        <!-- END GRAND MOCK TESTS SECTION -->
+
+
     </section>
 
 </main>
@@ -501,4 +752,4 @@
 <script src="script.js"></script>
 
 </body>
-</html> 
+</html>
