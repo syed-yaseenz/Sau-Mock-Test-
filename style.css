@@ -811,70 +811,106 @@ footer a {
     }
 }
 
-/* GRAND MOCK TEST PORTAL BANNER */
-.grand-portal-banner {
-  margin: 25px auto;
-  padding: 25px;
-  max-width: 1100px;
-  border-radius: 16px;
-  background: linear-gradient(120deg, #20243a, #5146c8);
-  color: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
+
+/* =====================================
+   GRAND MOCK TEST BUTTON
+   ===================================== */
+
+.grand-portal-card {
+    margin: 25px 0 30px;
+    padding: 24px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #20243a, #5146c8);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 8px 24px rgba(81, 70, 200, 0.18);
 }
 
-.grand-tag {
-  display: inline-block;
-  background: #07965c;
-  padding: 5px 12px;
-  border-radius: 20px;
-  font-size: 10px;
-  font-weight: 800;
-  margin-bottom: 10px;
+.grand-portal-content {
+    flex: 1;
+    min-width: 200px;
 }
 
-.grand-portal-banner h2 {
-  font-size: 24px;
-  margin: 0 0 5px;
+.grand-portal-label {
+    display: inline-block;
+    background: #07965c;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    margin-bottom: 10px;
 }
 
-.grand-portal-banner p {
-  margin: 0;
-  font-size: 13px;
-  opacity: .85;
+.grand-portal-card h2 {
+    color: #fff;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 0 0 7px;
+}
+
+.grand-portal-card p {
+    color: #e4e3ff;
+    font-size: 12px;
+    margin: 0;
+    line-height: 1.7;
+}
+
+.grand-portal-note {
+    display: block;
+    color: #e4e3ff;
+    font-size: 10px;
+    margin-top: 9px;
 }
 
 .grand-portal-btn {
-  display: inline-block;
-  background: #fff;
-  color: #5146c8;
-  padding: 13px 20px;
-  border-radius: 9px;
-  font-size: 12px;
-  font-weight: 800;
-  text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #fff;
+    color: #5146c8;
+    padding: 14px 19px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.25s ease;
 }
 
 .grand-portal-btn:hover {
-  background: #e9e6ff;
+    background: #e8e6ff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
 }
+
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
-  .grand-portal-banner {
-    margin: 18px 12px;
-    padding: 20px;
-  }
 
-  .grand-portal-banner h2 {
-    font-size: 21px;
-  }
+    .grand-portal-card {
+        padding: 19px 15px;
+        gap: 16px;
+    }
 
-  .grand-portal-btn {
-    width: 100%;
-    text-align: center;
-  }
+    .grand-portal-card h2 {
+        font-size: 19px;
+    }
+
+    .grand-portal-content {
+        min-width: 100%;
+    }
+
+    .grand-portal-btn {
+        width: 100%;
+        padding: 13px 10px;
+        text-align: center;
+    }
 }
- 
