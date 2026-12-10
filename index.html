@@ -15,175 +15,97 @@
 <link rel="stylesheet" href="style.css">
 
 <style>
+/* GRAND MOCK TEST BUTTON */
 
-/* GRAND MOCK TEST SECTION */
-
-.grand-mock-section {
-    margin-top: 25px;
-    margin-bottom: 35px;
-    padding: 22px 0;
-    border-top: 2px solid #eeeef4;
-    border-bottom: 2px solid #eeeef4;
-}
-
-.grand-badge {
-    background: #e4f7ed;
-    color: #07965c;
-    font-size: 10px;
-    font-weight: 800;
-    padding: 9px 13px;
-    border-radius: 20px;
-    white-space: nowrap;
-}
-
-.grand-test-list {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.grand-test-card {
+.grand-portal-card {
+    margin: 25px 0 30px;
+    padding: 24px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #20243a, #5146c8);
+    color: #fff;
     display: flex;
     align-items: center;
-    gap: 16px;
-    padding: 20px;
-    background: #f8f8ff;
-    border: 1px solid #e6e4fa;
-    border-left: 5px solid #5146c8;
-    border-radius: 14px;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-shadow: 0 8px 24px rgba(81,70,200,.18);
 }
 
-.medical-grand {
-    border-left-color: #07965c;
-}
-
-.grand-test-icon {
-    width: 48px;
-    height: 48px;
-    min-width: 48px;
-    display: grid;
-    place-items: center;
-    background: #e9e7ff;
-    color: #5146c8;
-    border-radius: 12px;
-    font-size: 21px;
-}
-
-.medical-grand .grand-test-icon {
-    background: #e4f7ed;
-    color: #07965c;
-}
-
-.grand-test-info {
+.grand-portal-content {
     flex: 1;
-    min-width: 0;
+    min-width: 200px;
 }
 
-.grand-test-info h3 {
-    color: #20243a;
-    font-size: 15px;
-    font-weight: 700;
+.grand-portal-label {
+    display: inline-block;
+    background: #07965c;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .7px;
+    margin-bottom: 10px;
+}
+
+.grand-portal-card h2 {
+    color: #fff;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 0 0 7px;
+}
+
+.grand-portal-card p {
+    color: #e4e3ff;
+    font-size: 12px;
     margin: 0;
-}
-
-.grand-test-info p {
-    color: #777e91;
-    font-size: 11px;
-    margin-top: 6px;
     line-height: 1.7;
 }
 
-.grand-description {
-    display: inline-block;
-    color: #07965c;
-    background: #e4f7ed;
-    padding: 5px 9px;
-    border-radius: 6px;
-    font-size: 11px;
-    font-weight: 600;
-    margin-top: 8px;
-}
-
-.grand-test-btn {
-    display: inline-block;
-    background: #5146c8;
-    color: #fff;
-    border: none;
-    padding: 11px 15px;
-    border-radius: 9px;
-    font-family: inherit;
-    font-size: 11px;
-    font-weight: 700;
-    white-space: nowrap;
+.grand-portal-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #fff;
+    color: #5146c8;
+    padding: 14px 19px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 800;
     text-decoration: none;
-    cursor: pointer;
-    pointer-events: auto;
-    opacity: 1;
-    transition: 0.3s ease;
+    white-space: nowrap;
+    transition: .25s ease;
 }
 
-.grand-test-btn:hover {
-    background: #07965c;
-    transform: translateY(-2px);
+.grand-portal-btn:hover {
+    background: #e8e6ff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
 }
 
-.medical-grand .grand-test-btn {
-    background: #07965c;
+.grand-portal-note {
+    display: block;
+    color: #e4e3ff;
+    font-size: 10px;
+    margin-top: 9px;
 }
 
-.medical-grand .grand-test-btn:hover {
-    background: #057548;
-}
-
-@media (max-width: 600px) {
-
-    .grand-test-card {
-        padding: 13px 10px;
-        gap: 9px;
+@media(max-width:600px) {
+    .grand-portal-card {
+        padding: 19px 15px;
+        gap: 16px;
     }
 
-    .grand-test-icon {
-        width: 36px;
-        height: 36px;
-        min-width: 36px;
-        font-size: 15px;
+    .grand-portal-card h2 {
+        font-size: 19px;
     }
 
-    .grand-test-info h3 {
-        font-size: 12px;
-    }
-
-    .grand-test-info p {
-        font-size: 9px;
-    }
-
-    .grand-description {
-        font-size: 9px;
-    }
-
-    .grand-test-btn {
-        padding: 9px 7px;
-        font-size: 9px;
-    }
-
-    .grand-badge {
-        font-size: 8px;
-        padding: 7px 8px;
-    }
-}
-
-@media (max-width: 360px) {
-
-    .grand-test-card {
-        flex-wrap: wrap;
-    }
-
-    .grand-test-btn {
+    .grand-portal-btn {
         width: 100%;
-        text-align: center;
+        padding: 13px 10px;
     }
 }
-
 </style>
 </head>
 
@@ -219,7 +141,6 @@
 
 </header>
 
-
 <main class="main-card">
 
 <!-- PROFILE SECTION -->
@@ -240,7 +161,6 @@
 
 </section>
 
-
 <!-- CONTACT BUTTONS -->
 
 <section class="contact-buttons">
@@ -248,32 +168,25 @@
     <a href="https://whatsapp.com/channel/0029Vb1eAZXJZg4EXCX2Ki27"
        class="contact-btn whatsapp"
        target="_blank" rel="noopener">
-
         <i class="fab fa-whatsapp"></i>
         WhatsApp Channel
-
     </a>
 
     <a href="https://www.facebook.com/gulversity"
        class="contact-btn facebook"
        target="_blank" rel="noopener">
-
         <i class="fab fa-facebook-f"></i>
         Facebook Page
-
     </a>
 
     <a href="https://wa.me/923003743950"
        class="contact-btn contact"
        target="_blank" rel="noopener">
-
         <i class="fas fa-headset"></i>
         Contact Us
-
     </a>
 
 </section>
-
 
 <!-- REGISTRATION SECTION -->
 
@@ -285,14 +198,12 @@
 
     <div class="registration-content">
 
-        <span class="registration-label">
-            IMPORTANT NOTICE
-        </span>
+        <span class="registration-label">IMPORTANT NOTICE</span>
 
         <h2>Registration Required</h2>
 
         <p>
-            To access all Mock Tests, students must complete the
+            To access all Mock Tests & Grand Mock Test students must complete the
             Registration Form first.
         </p>
 
@@ -310,11 +221,9 @@
            class="register-btn"
            target="_blank"
            rel="noopener noreferrer">
-
             <i class="fas fa-user-plus"></i>
             REGISTER NOW TO ACCESS ALL MOCK TESTS
             <i class="fas fa-arrow-right"></i>
-
         </a>
 
         <small>
@@ -325,116 +234,42 @@
 
 </section>
 
+<!-- GRAND MOCK TEST SEPARATE PAGE BUTTON -->
 
-<!-- AVAILABLE TESTS -->
+<section class="grand-portal-card">
+
+    <div class="grand-portal-content">
+
+        <span class="grand-portal-label">
+            <i class="fas fa-star"></i> NOW AVAILABLE
+        </span>
+
+        <h2>
+            <i class="fas fa-trophy"></i>
+            Grand Mock Tests
+        </h2>
+
+        <p>
+            Special Grand Mock Tests for Pre-Medical and
+            Pre-Engineering students.
+        </p>
+
+        <span class="grand-portal-note">
+            100 MCQs · 100 Marks · 100 Minutes
+        </span>
+
+    </div>
+
+    <a href="grand-mock-test/index.html" class="grand-portal-btn">
+        EXPLORE GRAND MOCK TESTS
+        <i class="fas fa-arrow-right"></i>
+    </a>
+
+</section>
+
+<!-- AVAILABLE REGULAR MOCK TESTS -->
 
 <section class="tests-section">
-
-    <!-- GRAND MOCK TESTS - TOP PRIORITY -->
-
-    <section class="grand-mock-section">
-
-        <div class="section-heading">
-
-            <div>
-                <h2>
-                    <i class="fas fa-trophy"></i>
-                    Grand Mock Tests
-                </h2>
-
-                <p>
-                    Special Grand Mock Tests for SAU Entry Test 2026
-                </p>
-            </div>
-
-            <span class="grand-badge">
-                NOW AVAILABLE
-            </span>
-
-        </div>
-
-
-        <div class="grand-test-list">
-
-            <!-- PRE-MEDICAL GRAND TEST -->
-
-            <div class="grand-test-card medical-grand">
-
-                <div class="grand-test-icon">
-                    <i class="fas fa-dna"></i>
-                </div>
-
-                <div class="grand-test-info">
-
-                    <h3>Grand Mock Test – Pre-Medical</h3>
-
-                    <p>
-                        Pre-Medical · 100 MCQs ·
-                        100 Total Marks · 100 Minutes
-                    </p>
-
-                    <span class="grand-description">
-                        <i class="fas fa-check-circle"></i>
-                        Fully Operational · Start Now
-                    </span>
-
-                </div>
-
-                <a href="https://www.rayvila.com/g.php/241008011611"
-                   class="grand-test-btn"
-                   target="_blank"
-                   rel="noopener noreferrer">
-
-                    START GRAND TEST
-                    <i class="fas fa-arrow-right"></i>
-
-                </a>
-
-            </div>
-
-
-            <!-- PRE-ENGINEERING GRAND TEST -->
-
-            <div class="grand-test-card engineering-grand">
-
-                <div class="grand-test-icon">
-                    <i class="fas fa-calculator"></i>
-                </div>
-
-                <div class="grand-test-info">
-
-                    <h3>Grand Mock Test – Pre-Engineering</h3>
-
-                    <p>
-                        Pre-Engineering · 100 MCQs ·
-                        100 Total Marks · 100 Minutes
-                    </p>
-
-                    <span class="grand-description">
-                        <i class="fas fa-check-circle"></i>
-                        Fully Operational · Start Now
-                    </span>
-
-                </div>
-
-                <a href="https://www.rayvila.com/g.php/241008011644"
-                   class="grand-test-btn"
-                   target="_blank"
-                   rel="noopener noreferrer">
-
-                    START GRAND TEST
-                    <i class="fas fa-arrow-right"></i>
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- REGULAR TESTS HEADING -->
 
     <div class="section-heading">
 
@@ -451,7 +286,6 @@
 
     </div>
 
-
     <!-- PRE-MEDICAL -->
 
     <div class="group-heading medical-heading">
@@ -459,26 +293,16 @@
         Pre-Medical
     </div>
 
-
-    <!-- PRE-MEDICAL REGISTRATION -->
-
     <div class="registration-reminder">
-
         <a href="https://docs.google.com/forms/d/1t76SO3j380SqWgoWIX64C0JE6DS8AYIYCFx8lxLrAiY/edit?chromeless=1"
-           target="_blank"
-           rel="noopener noreferrer">
-
+           target="_blank" rel="noopener noreferrer">
             <i class="fas fa-user-plus"></i>
             REGISTER HERE
             <i class="fas fa-arrow-right"></i>
-
         </a>
-
     </div>
 
-
     <div class="test-list">
-
 
         <div class="test-item">
             <div class="test-info">
@@ -488,11 +312,8 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119210639" class="test-btn" data-test="medical-01" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119210639" class="test-btn" data-test="medical-01" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -502,11 +323,8 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119210640" class="test-btn" data-test="medical-02" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119210640" class="test-btn" data-test="medical-02" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -516,11 +334,8 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119225902" class="test-btn" data-test="medical-03" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119225902" class="test-btn" data-test="medical-03" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -530,11 +345,8 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119225921" class="test-btn" data-test="medical-04" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119225921" class="test-btn" data-test="medical-04" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -544,11 +356,8 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119225922" class="test-btn" data-test="medical-05" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119225922" class="test-btn" data-test="medical-05" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -558,11 +367,8 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119230042" class="test-btn" data-test="medical-06" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119230042" class="test-btn" data-test="medical-06" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -572,11 +378,8 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119230057" class="test-btn" data-test="medical-07" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119230057" class="test-btn" data-test="medical-07" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -586,11 +389,8 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119230117" class="test-btn" data-test="medical-08" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119230117" class="test-btn" data-test="medical-08" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -600,11 +400,8 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119230139" class="test-btn" data-test="medical-09" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119230139" class="test-btn" data-test="medical-09" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -614,13 +411,10 @@
                     <p>Pre-Medical · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261120122118" class="test-btn" data-test="medical-10" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261120122118" class="test-btn" data-test="medical-10" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
 
     </div>
-
 
     <!-- PRE-ENGINEERING -->
 
@@ -629,26 +423,16 @@
         Pre-Engineering
     </div>
 
-
-    <!-- PRE-ENGINEERING REGISTRATION -->
-
     <div class="registration-reminder">
-
         <a href="https://docs.google.com/forms/d/1t76SO3j380SqWgoWIX64C0JE6DS8AYIYCFx8lxLrAiY/edit?chromeless=1"
-           target="_blank"
-           rel="noopener noreferrer">
-
+           target="_blank" rel="noopener noreferrer">
             <i class="fas fa-user-plus"></i>
             REGISTER HERE
             <i class="fas fa-arrow-right"></i>
-
         </a>
-
     </div>
 
-
     <div class="test-list">
-
 
         <div class="test-item">
             <div class="test-info">
@@ -658,11 +442,8 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119230156" class="test-btn" data-test="engineering-01" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119230156" class="test-btn" data-test="engineering-01" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -672,11 +453,8 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119230215" class="test-btn" data-test="engineering-02" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119230215" class="test-btn" data-test="engineering-02" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -686,11 +464,8 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261119230228" class="test-btn" data-test="engineering-03" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261119230228" class="test-btn" data-test="engineering-03" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -700,11 +475,8 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261120121828" class="test-btn" data-test="engineering-04" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261120121828" class="test-btn" data-test="engineering-04" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -714,11 +486,8 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261120121841" class="test-btn" data-test="engineering-05" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261120121841" class="test-btn" data-test="engineering-05" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -728,11 +497,8 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261120121901" class="test-btn" data-test="engineering-06" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261120121901" class="test-btn" data-test="engineering-06" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -742,11 +508,8 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261120121912" class="test-btn" data-test="engineering-07" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261120121912" class="test-btn" data-test="engineering-07" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -756,11 +519,8 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261120121928" class="test-btn" data-test="engineering-08" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261120121928" class="test-btn" data-test="engineering-08" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -770,11 +530,8 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261120121946" class="test-btn" data-test="engineering-09" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261120121946" class="test-btn" data-test="engineering-09" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
-
 
         <div class="test-item">
             <div class="test-info">
@@ -784,9 +541,7 @@
                     <p>Pre-Engineering · 50 MCQs · 2 Marks Each · 100 Total Marks · 50 Minutes</p>
                 </div>
             </div>
-            <a href="https://www.rayvila.com/g.php/261120122002" class="test-btn" data-test="engineering-10" target="_blank" rel="noopener">
-                Take Test <i class="fas fa-arrow-up-right-from-square"></i>
-            </a>
+            <a href="https://www.rayvila.com/g.php/261120122002" class="test-btn" data-test="engineering-10" target="_blank" rel="noopener">Take Test <i class="fas fa-arrow-up-right-from-square"></i></a>
         </div>
 
     </div>
@@ -794,7 +549,6 @@
 </section>
 
 </main>
-
 
 <!-- FOOTER -->
 
@@ -809,12 +563,9 @@
     </p>
 
     <a href="https://wa.me/923003743950"
-       target="_blank"
-       rel="noopener">
-
+       target="_blank" rel="noopener">
         <i class="fab fa-whatsapp"></i>
         Contact Support
-
     </a>
 
 </footer>
@@ -825,4 +576,3 @@
 
 </body>
 </html>
- 
