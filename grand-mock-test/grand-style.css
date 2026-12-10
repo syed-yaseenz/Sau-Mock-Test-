@@ -869,3 +869,10 @@ footer a:hover {
         font-size: 10px;
     }
 }
+
+.contact-number {
+    margin-top: 15px !important;
+    font-weight: 700;
+    color: #fff2a6 !important;
+    font-size: 13px !important;
+}
